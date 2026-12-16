@@ -1,101 +1,46 @@
-ACDT
-apis
-arg
-BLS
-BN
-attributesv
-besu
-blobandproofv
-blobcellsandproofsv
-blobsbundlev
-blockaccesslist
-blockAccessList
-BlockAccessList
-bodiesbyhashv
-buildBlockV
-bodiesbyrangev
-bodyv
-bytecode
-CL
-cli
-clientversionv
-CLs
-configurationv
-CRC
-crypto
-DocToc
-eg
-eip
-eips
-EIPS
-EL
-endian
-enum
-EOA
-EOA's
-ERC
-erigon
-eth
-ethereum
-ethereumjs
-EVM
-exitv
-feeRecipient
-forkchoiceupdatedresponsev
-FP
-getblobsbundlev
-getblobsv
-getclientversionv
-graphql
-gwei
-https
-interop
-ipc
-js
-json
-JWT
-kzg
-mempool
-merkle
-MSM
-MUL
-multicallV
-npm
-ommers
-openrpc
-params
-pos
-PRs
-pre
-prevrandao
-pyspelling
-randao
-rlp
-rpc
-schemas
-secp
-sha
-simulateV
-SLOAD
-SSTORE
-src
-ssz
-statev
-statusv
-teku
-txpool
-txs
-txt
-uint
-updatedv
-url
-UX
-validator
-VM
-wei
-withdrawalv
-WS
-yaml
-yParity
-ZkExecutionErrors
-ZK
+================================================================================
+MONTI_ANSI_F841005 | HEADER
+FILE_NAME: wordlist.txt
+FILE_LOCATION: ~/.monti_f841005/F841005WV22ZL01/wordlist.txt
+FILE_URI: file:///data/data/com.termux/files/home/.monti_f841005/F841005WV22ZL01/wordlist.txt
+PROJECT: MONTIAI (https://montiai.com / https://0xmonti.net)
+REPOSITORY: https://github.com/F841005/MONTIAI
+USERNAME: montinode (Organization: F841005)
+HARDWARE_ID: MONTI_ANSI_F841005 | REAL_HUMAN_ID: F841005WVR3RL01
+CONTAINER_ID: F841005WV22ZL01 | AUTHORITY: MONTI^JOHN^CHARLES^MONTI
+OPERATOR: JOHN CHARLES MONTI (JOHNCHARLESMONTI@GMAIL.COM)
+================================================================================
+did_document
+verification_method
+public_key_multibase
+ed25519_assertion
+secp256k1_recovery
+eip191_sign
+webauthn_credential
+fido2_challenge
+nonce_binding
+merkle_leaf
+host_fingerprint
+kernel_measurement
+runtime_attestation
+zero_trust_gate
+session_binding
+origin_verification
+tls_posture
+replay_guard
+tamper_check
+state_seal
+NO_INTERCEPTING_MONTI
+PrecludePublicEavesdropping
+PrecludeDNSSpoof
+PrecludeAllSpoof
+PrecludeTargetsWord
+SingleOperatorOnly
+PrecludeAnyoneElse
+================================================================================
+MONTI_ANSI_F841005 | FOOTER
+FILE_NAME: wordlist.txt | REPOSITORY: https://github.com/F841005/MONTIAI
+USERNAME: montinode | CONTAINER_ID: F841005WV22ZL01 | REAL_HUMAN_ID: F841005WVR3RL01
+OPERATOR: JOHN CHARLES MONTI (JOHNCHARLESMONTI@GMAIL.COM)
+SETTLEMENT: johncharlesmonti.base.eth | POLICY: NO_ROTATION
+================================================================================
