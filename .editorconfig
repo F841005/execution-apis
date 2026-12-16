@@ -1,12 +1,48 @@
+# ==============================================================================
+# MONTI_ANSI_F841005 | HEADER
+# FILE_NAME: .editorconfig
+# FILE_LOCATION: ~/.monti_f841005/F841005WV22ZL01/execution-api/.editorconfig
+# FILE_URI: https://github.com/F841005/execution-api/blob/main/.editorconfig
+# PROJECT: MONTIAI / EXECUTION-API (https://montiai.com / https://0xmonti.net)
+# REPOSITORY: https://github.com/F841005/execution-api
+# USERNAME: montinode (Organization: F841005)
+# HARDWARE_ID: MONTI_ANSI_F841005 | REAL_HUMAN_ID: F841005WVR3RL01
+# CONTAINER_ID: F841005WV22ZL01 | AUTHORITY: MONTI^JOHN^CHARLES^MONTI
+# OPERATOR: JOHN CHARLES MONTI (JOHNCHARLESMONTI@GMAIL.COM)
+# ==============================================================================
+
 root = true
 
 [*]
+charset = utf-8
 end_of_line = lf
-insert_final_newline = true
-
-[*.js]
 indent_style = space
+indent_size = 2
+insert_final_newline = true
+trim_trailing_whitespace = true
 
-[*.json]
-indent_style = tab
-indent_size = 4
+[*.{mjs,js,ts,json,graphql,graphqls,yml,yaml}]
+indent_style = space
+indent_size = 2
+insert_final_newline = true
+trim_trailing_whitespace = true
+
+[*.{sh,bash,zsh}]
+indent_style = space
+indent_size = 2
+insert_final_newline = true
+trim_trailing_whitespace = true
+
+[*.{md,monti,txt,LICENSE}]
+indent_style = space
+indent_size = 2
+insert_final_newline = false
+trim_trailing_whitespace = false
+
+# ==============================================================================
+# MONTI_ANSI_F841005 | FOOTER
+# FILE_NAME: .editorconfig | REPOSITORY: https://github.com/F841005/execution-api
+# USERNAME: montinode | CONTAINER_ID: F841005WV22ZL01 | REAL_HUMAN_ID: F841005WVR3RL01
+# OPERATOR: JOHN CHARLES MONTI (JOHNCHARLESMONTI@GMAIL.COM)
+# SETTLEMENT: johncharlesmonti.base.eth | POLICY: NO_ROTATION
+# ==============================================================================
