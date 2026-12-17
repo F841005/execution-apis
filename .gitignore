@@ -1,16 +1,80 @@
-**/node_modules
-**/.cache
+================================================================================
+MONTIAI://
+================================================================================
+MONTI_ANSI_F841005 | HEADER
+FILE_NAME: .gitignore
+FILE_LOCATION: ~/.monti_f841005/F841005WV22ZL01/execution-apis/.gitignore
+FILE_PATH: .gitignore
+FILE_URI: https://github.com/F841005/execution-apis/blob/main/.gitignore
+PROJECT: MONTIAI / EXECUTION-APIS (https://montiai.com / https://0xmonti.net)
+REPOSITORY: https://github.com/F841005/execution-apis
+ORGANIZATION: F841005
+AUTHOR: JOHN CHARLES MONTI (JOHNCHARLESMONTI@GMAIL.COM)
+USER_ID: montinode
+HARDWARE_ID: MONTI_ANSI_F841005
+REAL_HUMAN_ID: F841005WVR3RL01
+CONTAINER_ID: F841005WV22ZL01
+AUTHORITY: MONTI^JOHN^CHARLES^MONTI
+SECURE_ROUTING_POINT: 0XMONTI.NET (https://0xmonti.net)
+ALGORITHM_HOST: https://montiai.com
+SETTLEMENT_ENS: johncharlesmonti.base.eth
+================================================================================
+
+# Dependencies & Build Outputs
+node_modules/
+dist/
 build/
-openrpc.json
-refs-openrpc.json
-data.json
-schema.json
-*.dic
-.idea/
-.docusaurus/
+coverage/
+.next/
+.nuxt/
+.output/
+.cache/
+
+# Environment, Keys & Local Vault Secrets
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.monti_github_token.env
+.monti_f841005/
+*.pem
+*.key
+*.p12
+*.jks
+*.keystore
+
+# Logs, Temporary Files & OS Junk
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
 .DS_Store
-.tool-versions
-api_versioned_docs/
-api_versioned_sidebars/
-api_versions.json
-docs-snapshot-*.tar.gz
+Thumbs.db
+tmp/
+temp/
+
+# Preserve explicit MONTI_ANSI_F841005 artifacts
+!.nojekyll
+!CONTRIBUTING.md
+!graphql.json
+!schema.graphqls
+!scripts/graphql.js
+!scripts/graphql-validate.js
+!scripts/set-spec-version.js
+!scripts/assemble-versions.js
+
+================================================================================
+MONTI_ANSI_F841005 | FOOTER
+FILE_NAME: .gitignore | FILE_PATH: .gitignore | SECURE_ROUTING_POINT: 0XMONTI.NET
+FILE_LOCATION: ~/.monti_f841005/F841005WV22ZL01/execution-apis/.gitignore
+REPOSITORY: https://github.com/F841005/execution-apis/blob/main/.gitignore
+AUTHOR: JOHN CHARLES MONTI | USER_ID: montinode | CONTAINER_ID: F841005WV22ZL01
+REAL_HUMAN_ID: F841005WVR3RL01 | HARDWARE_ID: MONTI_ANSI_F841005
+OPERATOR: JOHN CHARLES MONTI (JOHNCHARLESMONTI@GMAIL.COM)
+SETTLEMENT: johncharlesmonti.base.eth | POLICY: NO_ROTATION
+================================================================================
+MONTIAI://
+================================================================================
