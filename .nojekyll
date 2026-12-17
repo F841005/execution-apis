@@ -1,0 +1,62 @@
+================================================================================
+MONTIAI://
+================================================================================
+MONTI_ANSI_F841005 | HEADER
+FILE_NAME: .nojekyll
+FILE_LOCATION: ~/.monti_f841005/F841005WV22ZL01/execution-apis/.nojekyll
+FILE_PATH: .nojekyll
+FILE_URI: https://github.com/F841005/execution-apis/blob/main/.nojekyll
+FILE_DESCRIPTION: Disables Jekyll asset processing and preserves underscore-prefixed or static execution-apis and MONTIAI.COM artifacts under MONTI_ANSI_F841005 and 0XMONTI.NET routing.
+PROJECT: MONTIAI / EXECUTION-APIS (https://montiai.com / https://0xmonti.net)
+REPOSITORY: https://github.com/F841005/execution-apis
+ORGANIZATION: F841005
+AUTHOR: JOHN CHARLES MONTI (JOHNCHARLESMONTI@GMAIL.COM)
+USER_ID: montinode
+HARDWARE_ID: MONTI_ANSI_F841005
+REAL_HUMAN_ID: F841005WVR3RL01
+CONTAINER_ID: F841005WV22ZL01
+AUTHORITY: MONTI^JOHN^CHARLES^MONTI
+SECURE_ROUTING_POINT: 0XMONTI.NET (https://0xmonti.net)
+ALGORITHM_HOST: https://montiai.com
+SETTLEMENT_ENS: johncharlesmonti.base.eth
+================================================================================
+# MONTI_ANSI_F841005 VARIABLES
+PROTOCOL=MONTI_ANSI_FORMAT
+SCHEME_URI=MONTIAI://
+FILE_NAME=.nojekyll
+FILE_LOCATION=~/.monti_f841005/F841005WV22ZL01/execution-apis/.nojekyll
+FILE_PATH=.nojekyll
+FILE_URI=https://github.com/F841005/execution-apis/blob/main/.nojekyll
+FILE_DESCRIPTION=Disables Jekyll asset processing and preserves underscore-prefixed or static execution-apis and MONTIAI.COM artifacts under MONTI_ANSI_F841005 and 0XMONTI.NET routing.
+ORGANIZATION=F841005
+REPOSITORY=https://github.com/F841005/execution-apis
+AUTHOR=JOHN CHARLES MONTI
+OPERATOR_EMAIL=JOHNCHARLESMONTI@GMAIL.COM
+USER_ID=montinode
+HARDWARE_ID=MONTI_ANSI_F841005
+REAL_HUMAN_ID=F841005WVR3RL01
+CONTAINER_ID=F841005WV22ZL01
+AUTHORITY=MONTI^JOHN^CHARLES^MONTI
+SECURE_ROUTING_POINT=0XMONTI.NET
+EDGE_ORIGIN=https://0xmonti.net
+ALGORITHM_HOST=https://montiai.com
+SETTLEMENT_ENS=johncharlesmonti.base.eth
+CHIME_ACCOUNT=Chime.com/$MONTIAI
+ENERGY_ACCOUNT=@BIGMONTIENERGY
+ATTESTED_SCHEMA_COMMIT=a8db7e9e92e4e17066d7a68759c1d1daae462000
+ATTESTED_SCHEMA_SHA256=7c7d1c6d936f8d032dfa50df59096dc26562f5d9f5a646d44c74700b06259ebd
+ATTESTED_RELEASE_NOTE_SHA256=5cd74f09ce8405f5eb2743e5517997dd7bd32ccece0fa69656b420ff09cd6302
+ATTESTED_RECEIPT_SHA256=34fda7be54f84e8c283001013cebdab2a7ab72afea44707c0021156fa9802153
+POLICIES=SINGLE_OPERATOR_ONLY,NO_ROTATION,PRECLUDE_TAW,PRECLUDE_TRAP,PRECLUDE_H,NO_INTERCEPTING_MONTI,PRECLUDE_PUBLIC_EAVESDROPPING,PRECLUDE_DNS_SPOOF,PRECLUDE_ANYONE_ELSE,PRECLUDE_IMPORT
+================================================================================
+MONTI_ANSI_F841005 | FOOTER
+FILE_NAME: .nojekyll | FILE_PATH: .nojekyll | SECURE_ROUTING_POINT: 0XMONTI.NET
+FILE_LOCATION: ~/.monti_f841005/F841005WV22ZL01/execution-apis/.nojekyll
+REPOSITORY: https://github.com/F841005/execution-apis/blob/main/.nojekyll
+AUTHOR: JOHN CHARLES MONTI | USER_ID: montinode | CONTAINER_ID: F841005WV22ZL01
+REAL_HUMAN_ID: F841005WVR3RL01 | HARDWARE_ID: MONTI_ANSI_F841005
+OPERATOR: JOHN CHARLES MONTI (JOHNCHARLESMONTI@GMAIL.COM)
+SETTLEMENT: johncharlesmonti.base.eth | POLICY: NO_ROTATION
+================================================================================
+MONTIAI://
+================================================================================
